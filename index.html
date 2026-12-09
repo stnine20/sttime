@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="STtime"><meta name="application-name" content="STtime">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <style>:root {
   color-scheme: dark;
   --bg: #0f1216; --panel: #171b21; --panel2: #1e232b; --line: #2a313b;
@@ -32,13 +32,14 @@ h3 { font-size: 14px; margin: 0 0 8px; color: var(--muted); }
 .warn-text { color: var(--warn); }
 
 /* 레이아웃 */
-.top { padding-top: calc(10px + env(safe-area-inset-top)) !important; position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: rgba(15,18,22,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-.brand { font-weight: 700; cursor: pointer; }
+.top { padding: calc(14px + env(safe-area-inset-top)) 16px 12px !important; position: relative; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.top .btn-sm { color: #fff; font-size: 15px; font-weight: 600; min-height: 38px; }
+.brand { font-weight: 800; font-size: 17px; color: #fff; cursor: pointer; }
 .who { position: relative; }
 .menu { position: absolute; right: 0; top: 110%; background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; min-width: 170px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,.4); }
 .menu button { display: block; width: 100%; text-align: left; padding: 12px 14px; background: none; border: 0; color: var(--text); font: inherit; cursor: pointer; }
 .menu button:hover { background: var(--panel); }
-.tabs { display: flex; gap: 4px; overflow-x: auto; padding: 8px 10px; border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: 49px; z-index: 9; scrollbar-width: none; }
+.tabs { display: flex; gap: 4px; overflow-x: auto; padding: 8px 10px; border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: env(safe-area-inset-top); z-index: 9; scrollbar-width: none; }
 .tab { white-space: nowrap; padding: 7px 12px; border-radius: 999px; color: var(--muted); font-size: 14px; }
 .tab.on { background: var(--accent2); color: #fff; }
 .page { max-width: 960px; margin: 0 auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
@@ -212,7 +213,7 @@ img, svg, video, canvas { max-width: 100%; }
 }
 </style></head>
 <body><div id="root"><div class="center muted" style="padding:40px;text-align:center">불러오는 중…</div></div>
-<script>window.__GAS__ = true; window.__WEB_API__ = "https://script.google.com/macros/s/AKfycbzBd91WwZuZkC51SJL56mAHdWUWtbD8LYBkPmtpYfM6RbuOB2Uf82fFg0V9cDJVjFVlUg/exec"; window.__BUILD__ = "1796821673981";
+<script>window.__GAS__ = true; window.__WEB_API__ = "https://script.google.com/macros/s/AKfycbzBd91WwZuZkC51SJL56mAHdWUWtbD8LYBkPmtpYfM6RbuOB2Uf82fFg0V9cDJVjFVlUg/exec"; window.__BUILD__ = "1796821852625";
 /* 새 버전 자동 반영: 앱을 열거나 다시 볼 때 최신 화면 파일을 확인해서 바뀌었으면 새로고침 (홈 화면 앱 캐시 대비) */
 (function () {
   var busy = false;
